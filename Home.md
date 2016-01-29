@@ -12,3 +12,9 @@ bind "unix:///tmp/puma.sock"
                                                                                 
 stdout_redirect "/var/www/logs/puma.out", "/var/www/logs/puma.err", true
 ```
+
+* Edit ```/etc/service/puma/run```
+
+```
+cd "/var/www/app/current"
+```
